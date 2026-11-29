@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-11-28T15:03:00.463Z",
+  "updatedAt": "2026-11-29T15:03:48.882Z",
   "matchesByDate": {
-    "2026-11-28": [
-      {
-        "time": "19:00",
-        "home": "Atlas",
-        "away": "Toluca",
-        "channels": [
-          "Canal 5",
-          "TUDN",
-          "ViX Premium",
-          "Layvtime",
-          "Layvtime YouTube",
-          "Azteca 7"
-        ]
-      },
-      {
-        "time": "21:10",
-        "home": "América",
-        "away": "Monterrey",
-        "channels": [
-          "Canal 5",
-          "TUDN",
-          "ViX Premium",
-          "Layvtime",
-          "Layvtime YouTube",
-          "Azteca 7"
-        ]
-      }
-    ],
     "2026-11-29": [
       {
         "time": "19:07",
