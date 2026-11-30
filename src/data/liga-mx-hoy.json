@@ -1,25 +1,54 @@
 {
-  "updatedAt": "2026-11-29T15:03:48.882Z",
+  "updatedAt": "2026-11-30T18:22:59.072Z",
   "matchesByDate": {
-    "2026-11-29": [
+    "2026-12-02": [
       {
-        "time": "19:07",
-        "home": "Chivas Guadalajara",
-        "away": "Pachuca",
+        "time": "20:00",
+        "home": "Toluca",
+        "away": "Cruz Azul",
         "channels": [
-          "Amazon Prime Video (Míralo en vivo)"
+          "aztecadeportes.com",
+          "FOX One",
+          "Canal 5",
+          "TUDN",
+          "ViX Premium",
+          "Azteca 7"
         ]
-      },
+      }
+    ],
+    "2026-12-03": [
       {
         "time": "21:00",
-        "home": "Cruz Azul",
-        "away": "Club León",
+        "home": "Monterrey",
+        "away": "Chivas Guadalajara",
         "channels": [
           "Canal 5",
           "TUDN",
           "ViX Premium",
-          "Layvtime",
-          "Layvtime YouTube"
+          "Layvtime"
+        ]
+      }
+    ],
+    "2026-12-05": [
+      {
+        "time": "21:00",
+        "home": "Cruz Azul",
+        "away": "Toluca",
+        "channels": [
+          "Canal 5",
+          "TUDN",
+          "ViX Premium",
+          "Layvtime"
+        ]
+      }
+    ],
+    "2026-12-06": [
+      {
+        "time": "20:07",
+        "home": "Chivas Guadalajara",
+        "away": "Monterrey",
+        "channels": [
+          "Amazon Prime Video (Míralo en vivo)"
         ]
       }
     ]
