@@ -1,23 +1,6 @@
 {
-  "updatedAt": "2026-12-03T06:15:26.250Z",
+  "updatedAt": "2026-12-04T14:19:27.455Z",
   "matchesByDate": {
-    "2026-12-03": [
-      {
-        "time": "21:00",
-        "home": "Monterrey",
-        "away": "Chivas Guadalajara",
-        "channels": [
-          "Canal 5",
-          "TUDN",
-          "ViX Premium",
-          "Layvtime",
-          "Layvtime YouTube",
-          "Azteca Deportes Network",
-          "Azteca Deportes App",
-          "Disney+ Premium"
-        ]
-      }
-    ],
     "2026-12-05": [
       {
         "time": "21:00",
@@ -31,7 +14,8 @@
           "Layvtime YouTube",
           "Azteca Deportes Network",
           "Azteca Deportes App",
-          "Disney+ Premium"
+          "Disney+ Premium",
+          "Azteca 7"
         ]
       }
     ],
@@ -41,7 +25,9 @@
         "home": "Chivas Guadalajara",
         "away": "Monterrey",
         "channels": [
-          "Amazon Prime Video (Míralo en vivo)"
+          "Amazon Prime Video (Míralo en vivo)",
+          "FOX",
+          "FOX One"
         ]
       }
     ]
