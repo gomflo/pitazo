@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-06T15:15:32.307Z",
+  "updatedAt": "2026-12-07T18:28:52.700Z",
   "matchesByDate": {
-    "2026-12-06": [
+    "2026-12-10": [
       {
-        "time": "20:07",
-        "home": "Chivas Guadalajara",
-        "away": "Monterrey",
+        "time": "15:00",
+        "home": "Cruz Azul",
+        "away": "Chivas Guadalajara",
         "channels": [
-          "Amazon Prime Video (Míralo en vivo)",
-          "FOX",
-          "FOX One"
+          "TUDN",
+          "ViX Premium"
+        ]
+      }
+    ],
+    "2026-12-13": [
+      {
+        "time": "15:00",
+        "home": "Chivas Guadalajara",
+        "away": "Cruz Azul",
+        "channels": [
+          "Amazon Prime Video (Míralo en vivo)"
         ]
       }
     ]
