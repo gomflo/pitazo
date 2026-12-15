@@ -1,13 +1,1329 @@
 {
-  "updatedAt": "2026-12-13T20:55:00.131Z",
+  "updatedAt": "2026-12-15T00:34:13.158Z",
   "matchesByDate": {
-    "2026-12-13": [
+    "2027-01-08": [
       {
-        "time": "20:07",
-        "home": "Chivas Guadalajara",
+        "time": "19:00",
+        "home": "Atlante",
+        "away": "Querétaro",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Atlas",
+        "away": "Club León",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "FC Juárez",
         "away": "Cruz Azul",
         "channels": [
-          "Amazon Prime Video (Míralo en vivo)"
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-09": [
+      {
+        "time": "17:00",
+        "home": "Atlético San Luis",
+        "away": "Pumas UNAM",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "América",
+        "away": "Necaxa",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Tigres UANL",
+        "away": "Santos Laguna",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Tijuana",
+        "away": "Chivas Guadalajara",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-10": [
+      {
+        "time": "18:00",
+        "home": "Toluca",
+        "away": "Puebla",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Pachuca",
+        "away": "Monterrey",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-15": [
+      {
+        "time": "19:00",
+        "home": "Necaxa",
+        "away": "Tigres UANL",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Tijuana",
+        "away": "América",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Puebla",
+        "away": "Querétaro",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-16": [
+      {
+        "time": "17:00",
+        "home": "Chivas Guadalajara",
+        "away": "Atlético San Luis",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Monterrey",
+        "away": "Atlas",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Cruz Azul",
+        "away": "Pachuca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-17": [
+      {
+        "time": "12:00",
+        "home": "Pumas UNAM",
+        "away": "FC Juárez",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "17:00",
+        "home": "Santos Laguna",
+        "away": "Toluca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Club León",
+        "away": "Atlante",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-22": [
+      {
+        "time": "19:00",
+        "home": "Atlético San Luis",
+        "away": "Monterrey",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "FC Juárez",
+        "away": "Toluca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Atlante",
+        "away": "Cruz Azul",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-23": [
+      {
+        "time": "17:00",
+        "home": "Pachuca",
+        "away": "Santos Laguna",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "América",
+        "away": "Club León",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Puebla",
+        "away": "Tijuana",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Tigres UANL",
+        "away": "Chivas Guadalajara",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-24": [
+      {
+        "time": "17:00",
+        "home": "Atlas",
+        "away": "Necaxa",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Querétaro",
+        "away": "Pumas UNAM",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-29": [
+      {
+        "time": "19:00",
+        "home": "Club León",
+        "away": "Tigres UANL",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Pumas UNAM",
+        "away": "Atlas",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Tijuana",
+        "away": "Pachuca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-30": [
+      {
+        "time": "17:00",
+        "home": "Chivas Guadalajara",
+        "away": "Puebla",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "17:00",
+        "home": "Santos Laguna",
+        "away": "Atlético San Luis",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Toluca",
+        "away": "Querétaro",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "América",
+        "away": "FC Juárez",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Monterrey",
+        "away": "Atlante",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-01-31": [
+      {
+        "time": "17:00",
+        "home": "Cruz Azul",
+        "away": "Necaxa",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-05": [
+      {
+        "time": "19:00",
+        "home": "Atlante",
+        "away": "Tijuana",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Puebla",
+        "away": "América",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-06": [
+      {
+        "time": "17:00",
+        "home": "Chivas Guadalajara",
+        "away": "Pachuca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "17:00",
+        "home": "Necaxa",
+        "away": "Santos Laguna",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Tigres UANL",
+        "away": "Atlas",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Cruz Azul",
+        "away": "Monterrey",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-07": [
+      {
+        "time": "17:00",
+        "home": "Atlético San Luis",
+        "away": "Toluca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Querétaro",
+        "away": "FC Juárez",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Club León",
+        "away": "Pumas UNAM",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-11": [
+      {
+        "time": "21:00",
+        "home": "Tijuana",
+        "away": "Necaxa",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-12": [
+      {
+        "time": "19:00",
+        "home": "Atlante",
+        "away": "Tigres UANL",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Atlas",
+        "away": "Atlético San Luis",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "FC Juárez",
+        "away": "Chivas Guadalajara",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-13": [
+      {
+        "time": "17:00",
+        "home": "Monterrey",
+        "away": "Puebla",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "17:00",
+        "home": "Pachuca",
+        "away": "Pumas UNAM",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Toluca",
+        "away": "Club León",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Santos Laguna",
+        "away": "Cruz Azul",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "América",
+        "away": "Querétaro",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-19": [
+      {
+        "time": "19:00",
+        "home": "Necaxa",
+        "away": "Toluca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Puebla",
+        "away": "Atlas",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-20": [
+      {
+        "time": "17:00",
+        "home": "Querétaro",
+        "away": "Tijuana",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "17:00",
+        "home": "Chivas Guadalajara",
+        "away": "Santos Laguna",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Monterrey",
+        "away": "Club León",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Cruz Azul",
+        "away": "Tigres UANL",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-21": [
+      {
+        "time": "12:00",
+        "home": "Pumas UNAM",
+        "away": "Atlante",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "18:00",
+        "home": "Pachuca",
+        "away": "FC Juárez",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Atlético San Luis",
+        "away": "América",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-26": [
+      {
+        "time": "19:00",
+        "home": "Atlante",
+        "away": "Puebla",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "FC Juárez",
+        "away": "Monterrey",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Tigres UANL",
+        "away": "Pachuca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-27": [
+      {
+        "time": "17:00",
+        "home": "Querétaro",
+        "away": "Chivas Guadalajara",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Atlas",
+        "away": "Toluca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "América",
+        "away": "Cruz Azul",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-02-28": [
+      {
+        "time": "17:00",
+        "home": "Pumas UNAM",
+        "away": "Santos Laguna",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Club León",
+        "away": "Necaxa",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Tijuana",
+        "away": "Atlético San Luis",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-03-05": [
+      {
+        "time": "19:00",
+        "home": "Atlético San Luis",
+        "away": "Tigres UANL",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Puebla",
+        "away": "FC Juárez",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Necaxa",
+        "away": "Pumas UNAM",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-03-06": [
+      {
+        "time": "17:00",
+        "home": "Chivas Guadalajara",
+        "away": "Club León",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "América",
+        "away": "Atlas",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Toluca",
+        "away": "Cruz Azul",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-03-07": [
+      {
+        "time": "17:00",
+        "home": "Santos Laguna",
+        "away": "Tijuana",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Pachuca",
+        "away": "Atlante",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Monterrey",
+        "away": "Querétaro",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-03-12": [
+      {
+        "time": "19:00",
+        "home": "Querétaro",
+        "away": "Atlético San Luis",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Atlante",
+        "away": "FC Juárez",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Tigres UANL",
+        "away": "Pumas UNAM",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-03-13": [
+      {
+        "time": "17:00",
+        "home": "Club León",
+        "away": "Puebla",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Toluca",
+        "away": "América",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Cruz Azul",
+        "away": "Chivas Guadalajara",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-03-14": [
+      {
+        "time": "17:00",
+        "home": "Atlas",
+        "away": "Santos Laguna",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Necaxa",
+        "away": "Pachuca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Tijuana",
+        "away": "Monterrey",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-03-19": [
+      {
+        "time": "19:00",
+        "home": "Tigres UANL",
+        "away": "Querétaro",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Atlético San Luis",
+        "away": "Club León",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Puebla",
+        "away": "Cruz Azul",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-03-20": [
+      {
+        "time": "17:00",
+        "home": "Pachuca",
+        "away": "América",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Monterrey",
+        "away": "Toluca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "FC Juárez",
+        "away": "Necaxa",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "Chivas Guadalajara",
+        "away": "Atlas",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-03-21": [
+      {
+        "time": "17:00",
+        "home": "Santos Laguna",
+        "away": "Atlante",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Pumas UNAM",
+        "away": "Tijuana",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-02": [
+      {
+        "time": "20:00",
+        "home": "FC Juárez",
+        "away": "Atlético San Luis",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Puebla",
+        "away": "Tigres UANL",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-03": [
+      {
+        "time": "18:00",
+        "home": "Atlas",
+        "away": "Tijuana",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "18:00",
+        "home": "Club León",
+        "away": "Santos Laguna",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Toluca",
+        "away": "Chivas Guadalajara",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Cruz Azul",
+        "away": "Pumas UNAM",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-04": [
+      {
+        "time": "17:00",
+        "home": "Querétaro",
+        "away": "Pachuca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "19:00",
+        "home": "Monterrey",
+        "away": "Necaxa",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "21:00",
+        "home": "América",
+        "away": "Atlante",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-09": [
+      {
+        "time": "20:00",
+        "home": "Atlante",
+        "away": "Atlas",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Tijuana",
+        "away": "Toluca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-10": [
+      {
+        "time": "18:00",
+        "home": "Club León",
+        "away": "Cruz Azul",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Santos Laguna",
+        "away": "Monterrey",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Tigres UANL",
+        "away": "FC Juárez",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Chivas Guadalajara",
+        "away": "América",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-11": [
+      {
+        "time": "13:00",
+        "home": "Pumas UNAM",
+        "away": "Puebla",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "18:00",
+        "home": "Necaxa",
+        "away": "Querétaro",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Pachuca",
+        "away": "Atlético San Luis",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-16": [
+      {
+        "time": "20:00",
+        "home": "Puebla",
+        "away": "Necaxa",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Atlético San Luis",
+        "away": "Atlante",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "FC Juárez",
+        "away": "Santos Laguna",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-17": [
+      {
+        "time": "18:00",
+        "home": "Toluca",
+        "away": "Tigres UANL",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Pumas UNAM",
+        "away": "Chivas Guadalajara",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Monterrey",
+        "away": "América",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-18": [
+      {
+        "time": "18:00",
+        "home": "Pachuca",
+        "away": "Club León",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Querétaro",
+        "away": "Atlas",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Cruz Azul",
+        "away": "Tijuana",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-23": [
+      {
+        "time": "20:00",
+        "home": "Toluca",
+        "away": "Pachuca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Atlante",
+        "away": "Chivas Guadalajara",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-24": [
+      {
+        "time": "18:00",
+        "home": "Club León",
+        "away": "Querétaro",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Tigres UANL",
+        "away": "Monterrey",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "América",
+        "away": "Pumas UNAM",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-25": [
+      {
+        "time": "18:00",
+        "home": "Santos Laguna",
+        "away": "Puebla",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "18:00",
+        "home": "Necaxa",
+        "away": "Atlético San Luis",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Atlas",
+        "away": "Cruz Azul",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Tijuana",
+        "away": "FC Juárez",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-04-30": [
+      {
+        "time": "20:00",
+        "home": "Atlético San Luis",
+        "away": "Puebla",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Atlante",
+        "away": "Necaxa",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-05-01": [
+      {
+        "time": "18:00",
+        "home": "Pachuca",
+        "away": "Atlas",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "18:00",
+        "home": "FC Juárez",
+        "away": "Club León",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Pumas UNAM",
+        "away": "Toluca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Tigres UANL",
+        "away": "Tijuana",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Santos Laguna",
+        "away": "América",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-05-02": [
+      {
+        "time": "18:00",
+        "home": "Chivas Guadalajara",
+        "away": "Monterrey",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Cruz Azul",
+        "away": "Querétaro",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-05-07": [
+      {
+        "time": "20:00",
+        "home": "Puebla",
+        "away": "Pachuca",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Toluca",
+        "away": "Atlante",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-05-08": [
+      {
+        "time": "18:00",
+        "home": "Querétaro",
+        "away": "Santos Laguna",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "18:00",
+        "home": "Atlas",
+        "away": "FC Juárez",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "América",
+        "away": "Tigres UANL",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Monterrey",
+        "away": "Pumas UNAM",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      }
+    ],
+    "2027-05-09": [
+      {
+        "time": "18:00",
+        "home": "Club León",
+        "away": "Tijuana",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "20:00",
+        "home": "Necaxa",
+        "away": "Chivas Guadalajara",
+        "channels": [
+          "Canal por confirmar"
+        ]
+      },
+      {
+        "time": "22:00",
+        "home": "Cruz Azul",
+        "away": "Atlético San Luis",
+        "channels": [
+          "Canal por confirmar"
         ]
       }
     ]
