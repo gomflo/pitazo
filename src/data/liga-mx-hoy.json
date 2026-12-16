@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:34:13.158Z",
+  "updatedAt": "2026-12-16T01:54:57.100Z",
   "matchesByDate": {
     "2027-01-08": [
       {
@@ -7,7 +7,8 @@
         "home": "Atlante",
         "away": "Querétaro",
         "channels": [
-          "Canal por confirmar"
+          "Disney+ Premium",
+          "ESPN"
         ]
       },
       {
@@ -15,7 +16,8 @@
         "home": "Atlas",
         "away": "Club León",
         "channels": [
-          "Canal por confirmar"
+          "ViX Premium",
+          "TUDN"
         ]
       },
       {
@@ -23,7 +25,8 @@
         "home": "FC Juárez",
         "away": "Cruz Azul",
         "channels": [
-          "Canal por confirmar"
+          "aztecadeportes.com",
+          "FOX One"
         ]
       }
     ],
@@ -33,7 +36,9 @@
         "home": "Atlético San Luis",
         "away": "Pumas UNAM",
         "channels": [
-          "Canal por confirmar"
+          "Disney+ Premium",
+          "ESPN",
+          "ViX Premium"
         ]
       },
       {
@@ -41,7 +46,8 @@
         "home": "América",
         "away": "Necaxa",
         "channels": [
-          "Canal por confirmar"
+          "ViX Premium",
+          "TUDN"
         ]
       },
       {
@@ -49,7 +55,8 @@
         "home": "Tigres UANL",
         "away": "Santos Laguna",
         "channels": [
-          "Canal por confirmar"
+          "aztecadeportes.com",
+          "FOX One"
         ]
       },
       {
@@ -57,7 +64,7 @@
         "home": "Tijuana",
         "away": "Chivas Guadalajara",
         "channels": [
-          "Canal por confirmar"
+          "FOX One"
         ]
       }
     ],
@@ -67,7 +74,10 @@
         "home": "Toluca",
         "away": "Puebla",
         "channels": [
-          "Canal por confirmar"
+          "ViX Premium",
+          "TUDN",
+          "aztecadeportes.com",
+          "FOX One"
         ]
       },
       {
@@ -75,7 +85,7 @@
         "home": "Pachuca",
         "away": "Monterrey",
         "channels": [
-          "Canal por confirmar"
+          "FOX One"
         ]
       }
     ],
@@ -85,7 +95,7 @@
         "home": "Necaxa",
         "away": "Tigres UANL",
         "channels": [
-          "Canal por confirmar"
+          "FOX One"
         ]
       },
       {
@@ -93,7 +103,7 @@
         "home": "Tijuana",
         "away": "América",
         "channels": [
-          "Canal por confirmar"
+          "FOX One"
         ]
       },
       {
@@ -101,7 +111,9 @@
         "home": "Puebla",
         "away": "Querétaro",
         "channels": [
-          "Canal por confirmar"
+          "Disney+ Premium",
+          "ESPN",
+          "aztecadeportes.com"
         ]
       }
     ],
@@ -111,7 +123,7 @@
         "home": "Chivas Guadalajara",
         "away": "Atlético San Luis",
         "channels": [
-          "Canal por confirmar"
+          "Amazon Prime Video (Míralo en vivo)"
         ]
       },
       {
@@ -119,7 +131,8 @@
         "home": "Monterrey",
         "away": "Atlas",
         "channels": [
-          "Canal por confirmar"
+          "ViX Premium",
+          "TUDN"
         ]
       },
       {
@@ -127,7 +140,8 @@
         "home": "Cruz Azul",
         "away": "Pachuca",
         "channels": [
-          "Canal por confirmar"
+          "ViX Premium",
+          "TUDN"
         ]
       }
     ],
@@ -137,7 +151,8 @@
         "home": "Pumas UNAM",
         "away": "FC Juárez",
         "channels": [
-          "Canal por confirmar"
+          "ViX Premium",
+          "TUDN"
         ]
       },
       {
@@ -145,7 +160,10 @@
         "home": "Santos Laguna",
         "away": "Toluca",
         "channels": [
-          "Canal por confirmar"
+          "Disney+ Premium",
+          "ESPN",
+          "ViX Premium",
+          "TUDN"
         ]
       },
       {
@@ -153,7 +171,7 @@
         "home": "Club León",
         "away": "Atlante",
         "channels": [
-          "Canal por confirmar"
+          "FOX One"
         ]
       }
     ],
